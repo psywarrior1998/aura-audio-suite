@@ -10,18 +10,17 @@ defaults:
 output_directory_name: "output_audio"
 temp_directory_name: "temp_processing"
 
-# AI Model settings
-# You can add more models here in the future
+# AI Model settings (all models are valid Demucs architectures)
 separation_models:
   demucs_fast:
-    name: "htdemucs_ft"
-    display_name: "Demucs (Fastest)"
-  demucs_high_quality:
     name: "htdemucs"
-    display_name: "Demucs (High Quality)"
-  spleeter:
-    name: "spleeter:2stems"
-    display_name: "Spleeter (CPU)"
+    display_name: "Demucs v4 (Fast / Balanced)"
+  demucs_high_quality:
+    name: "htdemucs_ft"
+    display_name: "Demucs v4 (Fine-Tuned Quality)"
+  demucs_mdx:
+    name: "mdx_extra_q"
+    display_name: "Demucs MDX (Quantized / Low RAM)"
 
 # Real-time preview settings
 preview_duration_ms: 5000 # 5 seconds

@@ -1,6 +1,6 @@
 demucs
-spleeter
 pydub
+audioop-lts; python_version >= "3.13"
 librosa
 soundfile
 numpy
@@ -10,6 +10,3 @@ customtkinter
 matplotlib
 torch
 torchaudio
-# --- Version Pinning to Fix Compatibility Issues ---
-omegaconf==2.3.0
-antlr4-python3-runtime==4.9.3
